@@ -1,0 +1,24 @@
+# Large / binary research data — kept outside the repo (see data/MANIFEST.md)
+*.zip
+*.gz
+*.parquet
+*.pth
+*.pt
+*.ckpt
+*.jpg
+*.jpeg
+*.png
+*.mp3
+*.wav
+*.docx
+
+# Derived bulk tables (regenerable from scripts/)
+*_predictions.csv
+*_calibrated_probs.csv
+agroclim_*_windows*.csv
+trajectory_hourly.csv
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

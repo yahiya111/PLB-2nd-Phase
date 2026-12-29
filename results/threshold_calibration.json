@@ -1,0 +1,20 @@
+{
+ "pilot14": {
+  "dry_n": 1530,
+  "dry_median": 3.07,
+  "dry_p90": 5.7,
+  "dry_p99": 42.95,
+  "wet_n": 4835,
+  "wet_median": 8.2,
+  "wet_p10": 2.4
+ },
+ "pilot15": {
+  "dry_n": 1938,
+  "dry_median": 0.0,
+  "dry_p90": 0.0,
+  "dry_p99": 0.0,
+  "wet_n": 2084,
+  "wet_median": 100.0,
+  "wet_p10": 46.75
+ }
+}

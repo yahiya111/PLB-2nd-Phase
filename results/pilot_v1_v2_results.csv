@@ -1,0 +1,5 @@
+,n,QWK,ordinal_MAE,macro_F1,severity_MAE_pct,leaf_Dice,lesion_Dice
+V1_mask_to_severity_valid,107.0,0.9852,0.0561,0.9081,0.947,0.987,0.4694
+V1_mask_to_severity_test,106.0,0.9914,0.0283,0.9447,0.578,0.9878,0.4817
+V2_CORAL_valid,107.0,0.967,0.1215,0.8045,0.974,0.9852,0.4686
+V2_CORAL_test,106.0,0.9886,0.0377,0.9152,0.634,0.9869,0.481
